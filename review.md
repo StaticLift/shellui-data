@@ -4,7 +4,7 @@ Written by `scripts/ports_sync.py` (weekly GitHub Action). These VitaDB ports co
 to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB name>` to
 `ports.txt`, or add the title ID to `ignore.txt` so it is not proposed again.
 
-335 ports. Best SteamGridDB guess shown with its similarity (1.00 = same name).
+342 ports. Best SteamGridDB guess shown with its similarity (1.00 = same name).
 
 | Title ID | VitaDB name | Original game (from VitaDB) | Best SteamGridDB guess |
 |---|---|---|---|
@@ -45,8 +45,10 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `BOMB00001` | [Mad Bomber Vita](https://www.rinnegatamante.eu/vitadb/#/info/867) | Mad Bomber | [Mad Riders](https://www.steamgriddb.com/game/1952) (0.60) |
 | `BOUT00002` | [BlockOut II](https://www.rinnegatamante.eu/vitadb/#/info/18) | BlockOut II | [Blockout](https://www.steamgriddb.com/game/5260114) (0.84) |
 | `BROS00001` | [Gun Bros Vita](https://www.rinnegatamante.eu/vitadb/#/info/1510) | Gun Bros | [Gun Bombers](https://www.steamgriddb.com/game/9681) (0.74) |
+| `BRUCELEE1` | [Bruce Lee: Dragon Warrior Vita](https://www.rinnegatamante.eu/vitadb/#/info/1924) | Bruce Lee: Dragon Warrior | [Bruce Lee: Quest of the Dragon](https://www.steamgriddb.com/game/5356362) (0.60) |
 | `BTD500001` | [Bloons TD 5 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1440) | Bloons TD 5 | [Bloons TD5](https://www.steamgriddb.com/game/4847) (0.95) |
 | `BUBB13579` | [Everybody's Bubbles](https://www.rinnegatamante.eu/vitadb/#/info/794) | UnityBubbleGame | [everybody's sad](https://www.steamgriddb.com/game/29754) (0.76) |
+| `BUGP00001` | [Mushihimesama Vita](https://www.rinnegatamante.eu/vitadb/#/info/1911) | Mushihimesama | [Mushihime-sama](https://www.steamgriddb.com/game/8026) (0.96) |
 | `C2VITA001` | [Carpocalypse 2 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1703) | Carmageddon II | [Cardpocalypse](https://www.steamgriddb.com/game/29979) (0.89) |
 | `CAST00011` | [Castlevania Attack Vita](https://www.rinnegatamante.eu/vitadb/#/info/1452) | Castlevania Attack | [Castlevania](https://www.steamgriddb.com/game/37583) (0.76) |
 | `CCDV33333` | [Crazy Cattle Vita](https://www.rinnegatamante.eu/vitadb/#/info/1270) | Unity remake of Welcome to Crazy Cattle 3D | [Crazy Castle](https://www.steamgriddb.com/game/5438747) (0.92) |
@@ -93,7 +95,6 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `FLARERPG1` | [Flare RPG](https://www.rinnegatamante.eu/vitadb/#/info/1158) | Flare engine | [Flare Up](https://www.steamgriddb.com/game/5547515) (0.82) |
 | `FLOPROCKE` | [Flop Rocket](https://www.rinnegatamante.eu/vitadb/#/info/749) | Flop Rocket | [Floop: Rescue](https://www.steamgriddb.com/game/5290321) (0.70) |
 | `FLPR12345` | [Flipper Volcano Vita](https://www.rinnegatamante.eu/vitadb/#/info/1327) | Flipper Volcano | [Sokpop S09: Flipper Volcano](https://www.steamgriddb.com/game/5267097) (0.73) |
-| `FNAFSCN01` | [FNaF 1 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1871) | Five Nights at FreddyÃƒÆ'Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢s | [Five Nights at Freddy's](https://www.steamgriddb.com/game/5324) (0.71) |
 | `FOUT00001` | [Fallout CE](https://www.rinnegatamante.eu/vitadb/#/info/1034) | Fallout | [Fallout 3](https://www.steamgriddb.com/game/2322) (0.88) |
 | `FOUT00002` | [Fallout 2 CE](https://www.rinnegatamante.eu/vitadb/#/info/842) | Fallout 2 | [Fallout 3](https://www.steamgriddb.com/game/2322) (0.89) |
 | `FREESPACE` | [Freespace Collection](https://www.rinnegatamante.eu/vitadb/#/info/1110) | Freespace and Freespace 2 | [Freespace 2](https://www.steamgriddb.com/game/3719) (0.65) |
@@ -112,6 +113,7 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `GHTR00001` | [Ghost Trick Native Vita](https://www.rinnegatamante.eu/vitadb/#/info/1882) | Ghost Trick | [Ghost or Trick](https://www.steamgriddb.com/game/5280719) (0.88) |
 | `GITS00001` | [Ghost in the Shell: First Assault Vita](https://www.rinnegatamante.eu/vitadb/#/info/1886) | Ghost in the Shell: First Assault Online | [Ghost in the Shell: Stand Alone Complex - First Assault Online](https://www.steamgriddb.com/game/7624) (0.80) |
 | `GNFC00002` | [Gunforce 2 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1745) | Gunforce 2 | [GunForce](https://www.steamgriddb.com/game/35987) (0.89) |
+| `GOFVITA00` | [Galaxy on Fire Vita](https://www.rinnegatamante.eu/vitadb/#/info/1917) | Galaxy on Fire | [Manticore Galaxy on Fire](https://www.steamgriddb.com/game/5490027) (0.74) |
 | `GSWR69420` | [Garfield's Wild Ride Vita](https://www.rinnegatamante.eu/vitadb/#/info/1435) | Garfield's Wild Ride | [Garfield's Nightmare](https://www.steamgriddb.com/game/5331506) (0.70) |
 | `GT3R00001` | [GT3 Revisited Vita](https://www.rinnegatamante.eu/vitadb/#/info/1881) | Gran Turismo 3 | [Gran Turismo 2](https://www.steamgriddb.com/game/36111) (0.93) |
 | `GTURISMO3` | [Gran Turismo 3 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1899) | Gran Turismo 3 | [Gran Turismo 2](https://www.steamgriddb.com/game/36111) (0.93) |
@@ -119,6 +121,7 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `HBDM00001` | [Hebdomad: Seven Vigils Vita](https://www.rinnegatamante.eu/vitadb/#/info/1618) | 7 Days Salvation | [7 Days a Skeptic](https://www.steamgriddb.com/game/38353) (0.62) |
 | `HBGMSGRV1` | [Grave](https://www.rinnegatamante.eu/vitadb/#/info/606) | Grave | [Grave VR](https://www.steamgriddb.com/game/14088) (0.77) |
 | `HEMAN0001` | [HE-MAN VITA](https://www.rinnegatamante.eu/vitadb/#/info/1791) | He-Man: The Most Powerful Game | [He-Man and the Masters of the Universe](https://www.steamgriddb.com/game/5263781) (0.57) |
+| `HGSKE1178` | [Hungry Shark Evolution Vita](https://www.rinnegatamante.eu/vitadb/#/info/1927) | Hungry Shark Evolution | [Hungry Shark World](https://www.steamgriddb.com/game/5283912) (0.75) |
 | `HIGURASHI` | [Higurashi Vita](https://www.rinnegatamante.eu/vitadb/#/info/271) | Higurashi | [Higurashi When They Cry Hou - Console Arcs](https://www.steamgriddb.com/game/5256007) (0.37) |
 | `HMRL00002` | [uMario Vita](https://www.rinnegatamante.eu/vitadb/#/info/830) | uMario | none |
 | `HOMM00003` | [homm3hd-vita](https://www.rinnegatamante.eu/vitadb/#/info/928) | HoMM III: HD | none |
@@ -161,11 +164,13 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `MHDH00001` | [Vita MHDH](https://www.rinnegatamante.eu/vitadb/#/info/1420) | Monster Hunter Dynamic Hunting | [Monster Hunter Freedom Unite](https://www.steamgriddb.com/game/21192) (0.72) |
 | `MIRROR000` | [mirrormagic](https://www.rinnegatamante.eu/vitadb/#/info/387) | mirrormagic | [Mirror Magic](https://www.steamgriddb.com/game/5286371) (0.96) |
 | `MMCOH0001` | [Might and Magic: Clash of Heroes Vita](https://www.rinnegatamante.eu/vitadb/#/info/1545) | Might and Magic: Clash of Heroes | [Might and Magic: World of Xeen](https://www.steamgriddb.com/game/5254175) (0.77) |
+| `MMVITA001` | [MMMerge Vita](https://www.rinnegatamante.eu/vitadb/#/info/1907) | MMMerge | none |
 | `MOQI00006` | [Undead Slayer](https://www.rinnegatamante.eu/vitadb/#/info/805) | Undead Slayer | [Undead Hunter](https://www.steamgriddb.com/game/16710) (0.69) |
 | `MVC200002` | [Marvel vs Capcom 2 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1898) | Marvel vs Capcom 2 | [Marvel vs. Capcom Origins](https://www.steamgriddb.com/game/5253578) (0.81) |
 | `NANOSAUR2` | [Nanosaur 2 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1241) | Nanosaur 2 | [Nanosaur](https://www.steamgriddb.com/game/5283453) (0.89) |
 | `NAUGHT201` | [Naught 2 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1351) | Naught 2 | [Naught](https://www.steamgriddb.com/game/5263843) (0.86) |
 | `NBA2K1600` | [NBA2K16 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1669) | NBA2K16 | [NBA 2K16](https://www.steamgriddb.com/game/7672) (0.93) |
+| `NBAJ00171` | [NBA JAM HD Vita](https://www.rinnegatamante.eu/vitadb/#/info/1914) | NBA JAM HD | [NBA Jam](https://www.steamgriddb.com/game/38915) (0.82) |
 | `NBDI56749` | [fast-areas NEON](https://www.rinnegatamante.eu/vitadb/#/info/1083) | fast-areas NEON | [Fast Detect](https://www.steamgriddb.com/game/6860) (0.54) |
 | `NECROVITA` | [Book of the Dead Vita](https://www.rinnegatamante.eu/vitadb/#/info/1424) | Book of the Dead: Lost Souls | [Book of the Old](https://www.steamgriddb.com/game/5279239) (0.84) |
 | `NINJA0001` | [Ninjago Tournament Vita](https://www.rinnegatamante.eu/vitadb/#/info/1750) | Ninjago Tournament | [LEGO Ninjago: Shadow of Ronin](https://www.steamgriddb.com/game/5267390) (0.52) |
@@ -206,6 +211,7 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `PICKRV016` | [Pickr VITA](https://www.rinnegatamante.eu/vitadb/#/info/238) | Pickr3ds | [Pickers](https://www.steamgriddb.com/game/1817) (0.83) |
 | `PIGI00001` | [IGI Vita](https://www.rinnegatamante.eu/vitadb/#/info/1666) | Project I.G.I | [Project I](https://www.steamgriddb.com/game/5434924) (0.82) |
 | `PLAGUEINC` | [Plague Inc. Vita](https://www.rinnegatamante.eu/vitadb/#/info/1658) | Plague Inc | [Plague Inc: Evolved](https://www.steamgriddb.com/game/2898) (0.71) |
+| `PNJN00001` | [PacNJumpNative](https://www.rinnegatamante.eu/vitadb/#/info/1922) | Pac'N-Jump | [Pac-Man Museum](https://www.steamgriddb.com/game/2654) (0.67) |
 | `POPPYKART` | [Poppy Kart Collection](https://www.rinnegatamante.eu/vitadb/#/info/1030) | Poppy Kart and Poppy Kart 2 | [Poppy Kart](https://www.steamgriddb.com/game/6831) (0.65) |
 | `PPERTRAIN` | [Paper Train Reloaded Vita](https://www.rinnegatamante.eu/vitadb/#/info/1304) | Paper Train Reloaded | [Paper Train Rush](https://www.steamgriddb.com/game/5562664) (0.72) |
 | `PPGMV2000` | [The Powerpuff Girls: Mojo Madness Vita](https://www.rinnegatamante.eu/vitadb/#/info/1520) | Powerpuff Girls: Mojo Madness | [The Powerpuff Girls: Him and Seek](https://www.steamgriddb.com/game/35598) (0.75) |
@@ -281,7 +287,7 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `STKV00001` | [Super Tux Kart Vita](https://www.rinnegatamante.eu/vitadb/#/info/1837) | Super Tux Kart | [SuperTuxKart](https://www.steamgriddb.com/game/5265836) (0.92) |
 | `STWF00001` | [Star Warfare: Alien Invasion](https://www.rinnegatamante.eu/vitadb/#/info/1386) | Star Warfare: Alien Invasion | [Star Wars Galaxies](https://www.steamgriddb.com/game/2769) (0.62) |
 | `SYOBONCAT` | [OpenSyobon](https://www.rinnegatamante.eu/vitadb/#/info/201) | OpenSyobon | none |
-| `TANK00001` | [Tanks 2027 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1741) | Tanks 2027 | [TANKS](https://www.steamgriddb.com/game/28397) (0.67) |
+| `TANK00001` | [Tanks 2027 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1741) | Tanks 2027 | [TANK 2007](https://www.steamgriddb.com/game/5566775) (0.84) |
 | `TDRV01990` | [Test Drive III Vita](https://www.rinnegatamante.eu/vitadb/#/info/1556) | Test Drive III | [Test Drive II](https://www.steamgriddb.com/game/34217) (0.96) |
 | `TECMAN001` | [Techmaniac THPG](https://www.rinnegatamante.eu/vitadb/#/info/1119) | Techmaniac | none |
 | `THEXTECH0` | [TheXTech](https://www.rinnegatamante.eu/vitadb/#/info/727) | Super Mario Bros X | [Super Mario Bros. 3 X](https://www.steamgriddb.com/game/5342960) (0.95) |
@@ -309,6 +315,7 @@ to a SteamGridDB game automatically. For each one: add `TITLEID = <SteamGridDB n
 | `VITALIERO` | [Wiiero](https://www.rinnegatamante.eu/vitadb/#/info/417) | Wiiero | none |
 | `VKQUAKE02` | [vkQuake2 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1701) | vkQuake2 | none |
 | `VOPTIRYAN` | [vOpenTyrian](https://www.rinnegatamante.eu/vitadb/#/info/13) | OpenTyrian | none |
+| `VOYAGERSP` | [vitaVoyagerSP](https://www.rinnegatamante.eu/vitadb/#/info/1934) | Star Trek: Voyager | [Star Trek: Voyager - Elite Force](https://www.steamgriddb.com/game/38118) (0.74) |
 | `VSDK20225` | [RuneScape 2 Vita](https://www.rinnegatamante.eu/vitadb/#/info/1733) | RuneScape 2 | [RuneScape](https://www.steamgriddb.com/game/34664) (0.90) |
 | `VTGS00100` | [.hack//ez-i](https://www.rinnegatamante.eu/vitadb/#/info/1339) | .hack//ez-i | [HACK_IT](https://www.steamgriddb.com/game/10750) (0.75) |
 | `WAGC00001` | [Wagic the Homebrew Vita](https://www.rinnegatamante.eu/vitadb/#/info/1394) | Wagic the Homebrew | none |
